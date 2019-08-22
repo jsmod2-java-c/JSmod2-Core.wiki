@@ -46,6 +46,18 @@ index: 值(基本类型和api类型都可以)
 
 伪代码例子就是找Map对象，然后得到一个players(players是里面的一个属性)数组，然后找到数组中name为xiaoming的Player.对象，然后从这个对象找到health最后返回
 
+> 插件式api
+
+在插件下建立一个包web，然后以web开头的包下写web插件
+同时需要导入SpringBoot Framework
+```java
+package web.cn.magiclu.plugin
+
+@Service
+public class WebService{
+//....
+}
+``` 
 
 
 
