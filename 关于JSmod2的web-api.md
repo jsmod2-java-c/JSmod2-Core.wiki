@@ -48,10 +48,9 @@ index: 值(基本类型和api类型都可以)
 
 > 插件式api
 
-在插件下建立一个包web，然后以web开头的包下写web插件
 同时需要导入SpringBoot Framework
 ```java
-package web.cn.magiclu.plugin
+package cn.magiclu.plugin
 
 @Service
 public class WebService{
