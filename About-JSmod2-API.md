@@ -1,0 +1,1 @@
+In fact, our api is completely consistent with smod2. The essential difference is that there will be get and set in front of the property instead of c#. You can refer to this now, we will perfect it in the future.
